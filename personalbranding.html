@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Branding</title>
+<link rel="stylesheet" href="pe">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f8f6f2, #eae7e2);
+    min-height: 100vh;
+}
+
+/* GRID */
+.container {
+    display: grid;
+    grid-template-areas:
+        "header"
+        "nav"
+        "content"
+        "footer";
+    gap: 20px;
+    padding: 25px;
+}
+
+/* HEADER */
+header {
+    grid-area: header;
+    text-align: center;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+header h1 {
+    color: #2c3e50;
+    font-size: 28px;
+}
+
+header p {
+    color: #7f8c8d;
+}
+
+/* NAV */
+nav {
+    grid-area: nav;
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #2c3e50;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: #dcd6cf;
+}
+
+/* CONTENT GRID */
+main {
+    grid-area: content;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(12px);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* TEXT */
+h2 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    grid-area: footer;
+    text-align: center;
+    padding: 15px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+    color: #777;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<header>
+    <h1>Amelia Rahayu</h1>
+    <p>Future Developer • Creative Mind</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="personalbranding.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="https://www.instagram.com/ameeliarahayu?igsh=MWN2aGF4ajRoOWc4cg%3D%3D&utm_source=qr" target="_blank">Contact</a></li>
+</nav>
+
+<main>
+    <section class="card">
+        <h2>Home</h2>
+    </section>
+
+    <section class="card">
+        <h2>About</h2>
+        <p>Aku tertarik dengan dunia teknologi, terutama desain web dan coding yang bisa menghasilkan karya digital menarik.</p>
+        <p>dan aku juga suka menari</p>
+    </section>
+
+    <section class="card">
+        <h2>Skills</h2>
+        <p>HTML • CSS • Basic JavaScript</p>
+        <p>UI Design • Creativity • Problem Solving</p>
+    </section>
+
+    <section class="card">
+        <h2>Contact</h2>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Amelia Rahayu</p>
+</footer>
+
+</div>
+
+</body>
+</html>
